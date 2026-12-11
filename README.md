@@ -1,1 +1,1 @@
-# APP finmate
+# app finmate
